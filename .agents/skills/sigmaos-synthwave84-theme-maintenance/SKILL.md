@@ -1,6 +1,6 @@
 ---
 name: sigmaos-synthwave84-theme-maintenance
-description: Maintain SigmaOS-synthwave84-theme (sigmaos): Maintain SigmaOS-synthwave84-theme implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-synthwave84-theme (sigmaos): Maintain SigmaOS-synthwave84-theme implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-synthwave84-theme Maintenance & Parity Skill
