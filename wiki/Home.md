@@ -1,6 +1,6 @@
 # SigmaOS-synthwave84-theme
 
-SigmaOS -synthwave84-theme component.
+> Forked from AaryanSinghChauhan09/SigmaOS-synthwave84-theme (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
