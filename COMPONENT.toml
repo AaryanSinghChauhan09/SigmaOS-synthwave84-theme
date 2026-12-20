@@ -1,5 +1,6 @@
 [component]
 name = "synthwave84-theme"
+description = "> Forked from AaryanSinghChauhan09/SigmaOS-synthwave84-theme (MIT). See `SIGMAOS_FORK.md`"
 id = "sigmaos-synthwave84-theme"
 kind = "component"
 license = "GPL-3.0-or-later"
