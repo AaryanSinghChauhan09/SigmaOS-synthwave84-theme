@@ -1,6 +1,6 @@
 # SigmaOS-synthwave84-theme
 
-- **Description:** SigmaOS component (fork of omacom upstream)
+- **Description:** Synthwave '84 neon desktop theme for SigmaOS
 - **Kind:** component
 - **Language:** Shell · **Maturity:** implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)

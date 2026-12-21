@@ -1,7 +1,5 @@
 # SigmaOS-synthwave84-theme
 
-> Forked from AaryanSinghChauhan09/SigmaOS-synthwave84-theme (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-synthwave84-theme` is a SigmaOS component repository. It follows the fleet-wide
