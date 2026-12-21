@@ -1,6 +1,6 @@
 # SigmaOS-synthwave84-theme Component Wiki
 
-SigmaOS SigmaOS-synthwave84-theme component
+Synthwave '84 neon desktop theme for SigmaOS
 
 ## Overview
 
