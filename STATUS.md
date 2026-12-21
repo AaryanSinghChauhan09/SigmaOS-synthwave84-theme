@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -synthwave84-theme component
+- **Description:** Synthwave '84 neon desktop theme for SigmaOS
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `synthwave84-theme` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
