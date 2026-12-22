@@ -6,7 +6,7 @@ Synthwave '84 neon desktop theme for SigmaOS
 
 SigmaOS-synthwave84-theme is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-synthwave84-theme`
 
 **Depends on:** (none)
 
